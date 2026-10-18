@@ -12,8 +12,8 @@ importers:
         specifier: ^5.18.0
         version: 5.18.2(@types/node@26.6.2)(rollup@4.63.4)(typescript@5.9.3)
       reactant-analyzer:
-        specifier: ^0.6.0
-        version: 0.6.0
+        specifier: ^0.7.0
+        version: 0.7.0
     devDependencies:
       '@types/node':
         specifier: ^26.6.2
@@ -1326,8 +1326,8 @@ packages:
   radix3@1.1.2:
     resolution: {integrity: sha512-b484I/7b8rDEdSDKckSSBA8knMpcdsXudlE/LNL639wFoHKwLbEkQFZHWEYwDC0wa0FKUcCY+GAF73Z7wxNVFA==}
 
-  reactant-analyzer@0.6.0:
-    resolution: {integrity: sha512-PhPuJZPnvNYdY2KwjHougC+slI+Cw1duGApJPlO6RfqazwlK0G4whbGJHA432rbdjk/0NiKrQ9vpQ31FfGaozQ==}
+  reactant-analyzer@0.7.0:
+    resolution: {integrity: sha512-t9hbN6KhpqF3u4yosGAukUnfjHkkWkINLGCeylVVgaWPA5BPhaSkkgCQBLLHRENfIU7/ov2uJ3oJr6b8k9YWnA==}
     engines: {node: '>=20.19'}
     hasBin: true
 
@@ -3083,7 +3083,7 @@ snapshots:
 
   radix3@1.1.2: {}
 
-  reactant-analyzer@0.6.0: {}
+  reactant-analyzer@0.7.0: {}
 
   readdirp@5.1.1: {}
 
